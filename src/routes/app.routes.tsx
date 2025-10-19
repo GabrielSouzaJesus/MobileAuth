@@ -17,18 +17,22 @@ const AppRoutes: React.FC = () => (
             name="SignIn"
             component={SignIn}
             options={{
-                headerStyle: {
-                backgroundColor:"#0B0817",
-            }}}
+                headerShown: false,
+            }}
         />
         <Screen
             name="RegisterUser"
             component={RegisterUser}
+            options={{
+                headerShown: false,
+            }}
         />
-
         <Screen
             name="Dashboard"
             component={Dashboard}
+            options={{
+                headerShown: false,
+            }}
         />
     </Navigator>
 );
